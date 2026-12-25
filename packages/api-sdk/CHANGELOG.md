@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.29.5](https://github.com/voiceflow/libs/compare/@voiceflow/api-sdk@3.29.4...@voiceflow/api-sdk@3.29.5) (2026-12-25)
+
+**Note:** Version bump only for package @voiceflow/api-sdk
+
 ## [3.29.4](https://github.com/voiceflow/libs/compare/@voiceflow/api-sdk@3.29.3...@voiceflow/api-sdk@3.29.4) (2026-10-13)
 
 **Note:** Version bump only for package @voiceflow/api-sdk

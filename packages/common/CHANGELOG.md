@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [8.12.1](https://github.com/voiceflow/libs/compare/@voiceflow/common@8.12.0...@voiceflow/common@8.12.1) (2026-12-25)
+
+### Bug Fixes
+
+* **common:** simplify the readable variable pattern (COR-17033) ([#598](https://github.com/voiceflow/libs/issues/598)) ([c13e57d](https://github.com/voiceflow/libs/commit/c13e57da3d49fd3192378fab273a86f52bc6b031))
+
 # [8.12.0](https://github.com/voiceflow/libs/compare/@voiceflow/common@8.11.1...@voiceflow/common@8.12.0) (2026-10-13)
 
 ### Features
