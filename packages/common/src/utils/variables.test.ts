@@ -123,6 +123,38 @@ describe('Utils | variables', () => {
       expect(replacedVariable).toBe('Hello, world!');
     });
 
+    it.each([
+      ['{user}', 'object'],
+      ['{user.name}', 'Ann'],
+      ['{user.tags[1]}', 'b'],
+      ['{user.grid[1][0]}', '3'],
+      ['{user.orders[0].items[1].id}', '7'],
+      ['{user.name} and {user.tags[0]}', 'Ann and a'],
+      ['{user.}', '{user.}'],
+      ['{user[x]}', '{user[x]}'],
+      ['{user..name}', '{user..name}'],
+      ['{user name}', '{user name}'],
+    ])('resolves %s', (phrase, expected) => {
+      const user = {
+        name: 'Ann',
+        tags: ['a', 'b'],
+        grid: [
+          [1, 2],
+          [3, 4],
+        ],
+        orders: [{ items: [{ id: 6 }, { id: 7 }] }],
+        toString: () => 'object',
+      };
+
+      expect(replaceVariables(phrase, { user })).toBe(expected);
+    });
+
+    it('keeps the type when the phrase is only a variable with a path', () => {
+      const tags = ['a', 'b'];
+
+      expect(replaceVariables('{user.tags}', { user: { tags } }, { keepTypeIfOnlyVariable: true })).toBe(tags);
+    });
+
     it('works with modifier', () => {
       const variable = 'name';
       const replacedVariable = replaceVariables(
