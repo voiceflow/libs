@@ -134,7 +134,7 @@ describe('Utils | variables', () => {
       ['{user[x]}', '{user[x]}'],
       ['{user..name}', '{user..name}'],
       ['{user name}', '{user name}'],
-    ])('resolves %s', (phrase, expected) => {
+    ])('renders %s as %s', (phrase, expected) => {
       const user = {
         name: 'Ann',
         tags: ['a', 'b'],
